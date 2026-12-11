@@ -71,5 +71,7 @@ class Curandeiro(Personagem):
         aliado.receber_cura(quantidade)
         print(f"{self.nome} curou {aliado.nome}!")
 
+    #Richard
+
     def __str__(self):
         return "Curandeiro - " + super().__str__()
