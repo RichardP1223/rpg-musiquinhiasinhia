@@ -5,7 +5,7 @@ class Guilda:
         self.membros = []
 
     def adicionar_membro(self, personagem):
-        # Regra: limite de 3 membros na guilda
+        
         if len(self.membros) < 3:
             self.membros.append(personagem)
             print(personagem.nome, "entrou na guilda!")
@@ -18,7 +18,7 @@ class Guilda:
 
     def tem_vivos(self):
         for membro in self.membros:
-            if membro.esta_vivo():  # ou verifique o atributo de vida do Papel A
+            if membro.esta_vivo():
                 return True
         return False
 
