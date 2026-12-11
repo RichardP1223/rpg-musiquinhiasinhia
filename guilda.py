@@ -30,3 +30,5 @@ class Inimigo(Personagem):
     def contra_atacar(self, alvo):
         print(self.nome, "contra-ataca", alvo.nome, "!")
         self.atacar(alvo)
+
+#Lara Giovana
